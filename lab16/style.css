@@ -1,0 +1,63 @@
+.ani1 div {
+  height: 50px;
+  width: 50px;
+  background-color: brown;
+  border-radius: 1000px;
+}
+@keyframes miscare {
+  0% {
+    margin-left: 0px;
+  }
+  100% {
+    margin-left: 100px;
+  }
+}
+
+@keyframes miscare_1 {
+  0% {
+    margin-left: 0px;
+  }
+  100% {
+    margin-left: 300px;
+  }
+}
+
+.ani2 div {
+  height: 50px;
+  width: 50px;
+  background-color: aquamarine;
+  border-radius: 1000px;
+
+  margin-top: 50px;
+  position: absolute;
+}
+
+#el1 {
+  animation: miscare 1s 0.2s infinite both alternate;
+}
+#el2 {
+  animation: miscare 1s 0.3s infinite both alternate;
+}
+#el3 {
+  animation: miscare 1s 0.4s infinite both alternate;
+}
+
+#el4 {
+  animation: miscare_1 1s 0.2s infinite both alternate;
+}
+#el5 {
+  animation: miscare_1 1s 0.3s infinite both alternate;
+}
+#el6 {
+  animation: miscare_1 1s 0.4s infinite both alternate;
+}
+
+
+/* 25 intrebari 30 main
+fara calculator propriu
+modul obiect orientta
+procedural
+validarea formularilor 
+temele pe ccare leam avut 
+sesiuni token
+ */
